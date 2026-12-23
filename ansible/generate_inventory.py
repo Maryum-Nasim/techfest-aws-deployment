@@ -50,4 +50,4 @@ inventory_path = Path(__file__).parent / "inventory.ini"
 inventory_path.write_text("\n".join(inventory))
 
 print("Tech Fest Ansible inventory created successfully.")
-print(inventory_path.read_text())S
+print(inventory_path.read_text())

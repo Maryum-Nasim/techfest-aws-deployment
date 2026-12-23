@@ -14,9 +14,9 @@ provider "aws" {
 
   default_tags {
     tags = {
-      Project    = "TechFest"
+      Project     = "TechFest"
       Environment = "Lab"
-      ManagedBy  = "Terraform"
+      ManagedBy   = "Terraform"
     }
   }
 }
